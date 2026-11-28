@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="460" viewBox="0 0 1440 460" role="img" aria-labelledby="title desc">
+<title id="title">Instagram Gate</title><desc id="desc">A pause before the scroll. Personal project built with Shortcuts, Scriptable and Focus.</desc>
+<rect width="1440" height="460" rx="24" fill="#111a21"/>
+<path d="M1050 0v460M1120 0v460M1190 0v460M1260 0v460M1330 0v460M1400 0v460" stroke="#20303a" stroke-width="1"/>
+<rect x="1110" y="104" width="184" height="252" rx="25" fill="#152a2c" stroke="#79cbb5" stroke-width="3"/>
+<path d="M1169 187v86M1235 187v86" stroke="#a4e0cd" stroke-width="15" stroke-linecap="round"/>
+<circle cx="1289" cy="114" r="10" fill="#d5a66d"/>
+<text x="74" y="100" fill="#8ccbb9" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="4">PERSONAL PROJECT / iOS AUTOMATION</text>
+<text x="70" y="195" fill="#f1f4ef" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="76">Instagram Gate</text>
+<text x="74" y="265" fill="#bdc9cb" font-family="Arial, Helvetica, sans-serif" font-size="35">A pause before the scroll.</text>
+<path d="M74 320h916" stroke="#33424a"/>
+<text x="74" y="371" fill="#94a8ad" font-family="Arial, Helvetica, sans-serif" font-size="19" letter-spacing="1">SHORTCUTS + SCRIPTABLE + FOCUS</text>
+<text x="888" y="371" fill="#94a8ad" font-family="Arial, Helvetica, sans-serif" font-size="19">v3.4.0</text>
+</svg>

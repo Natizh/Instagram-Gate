@@ -1,0 +1,6 @@
+build/
+signed/
+.DS_Store
+__pycache__/
+*.pyc
+IG Scriptable Sample.plist

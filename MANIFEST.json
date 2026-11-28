@@ -1,0 +1,12 @@
+{
+  "name": "Instagram Gate",
+  "version": "3.4.0",
+  "shortcuts": ["IG · Open", "IG · Launch", "IG · Close", "IG · Expire"],
+  "scriptable": "IG Gate Engine",
+  "cleanUpgradeRequired": false,
+  "accounting": "committed-minutes",
+  "stateKey": "IG_GATE_STATE_V3_2",
+  "sourceVersion": "3.4.0",
+  "buildRequiresLocalScriptableAction": true,
+  "focusAliases": {"Sleep": "Sonno"}
+}
