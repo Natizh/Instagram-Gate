@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Instagram Gate — Una pausa prima dello scroll." width="100%"></p>
+<p align="center"><img src="assets/banner.webp" alt="Instagram Gate — Una pausa prima dello scroll." width="100%"></p>
 
 <p align="center"><strong>Un progetto personale per mettere attrito all'apertura di Instagram, usando Comandi Rapidi, Scriptable e le Full immersion della mia routine.</strong></p>
 

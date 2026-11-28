@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Instagram Gate — A pause before the scroll." width="100%"></p>
+<p align="center"><img src="assets/banner.webp" alt="Instagram Gate — A pause before the scroll." width="100%"></p>
 
 <p align="center"><strong>A personal Instagram friction gate, built around iOS Shortcuts, Scriptable, and my daily Focus routine.</strong></p>
 
