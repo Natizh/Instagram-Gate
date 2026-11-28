@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.webp" alt="Instagram Gate — Una pausa prima dello scroll." width="100%"></p>
+# Instagram Gate
 
 <p align="center"><strong>Un progetto personale per mettere attrito all'apertura di Instagram, usando Comandi Rapidi, Scriptable e le Full immersion della mia routine.</strong></p>
 
@@ -6,11 +6,7 @@
 
 ## Perché l'ho creato
 
-Instagram era diventato qualcosa che aprivo prima ancora di decidere se volessi davvero usarlo. Volevo inserire una piccola interruzione tra quel gesto automatico e il feed: il tempo di scegliere un motivo e una durata.
-
-Il progetto è nato quando usavo un **iPhone 13 mini**. Cercavo una soluzione semplice, concreta e integrata con gli strumenti del telefono. Instagram Gate unisce le finestre native di Comandi Rapidi e le automazioni delle Full immersion a un piccolo motore JavaScript eseguito in Scriptable.
-
-**È una soluzione fortemente personalizzata.** Funziona nel contesto delle mie abitudini, delle mie Full immersion e delle mie preferenze sulle notifiche. Condivido l'implementazione e le ragioni delle scelte; per un'altra persona potrebbero servire impostazioni diverse e modifiche al codice.
+Ho iniziato questo progetto quando usavo un **iPhone 13 mini** e cercavo un modo semplice per limitare il tempo su Instagram, usando Comandi Rapidi, Scriptable e le Full immersion che avevo già configurato. È costruito sulla mia routine e sulle mie preferenze: per usarlo altrove potrebbe servire qualche adattamento.
 
 ## Come si usa
 
@@ -93,9 +89,7 @@ Le suite fornite coprono **26 scenari del motore e 9 test dell'installatore**, u
 
 ## Note from the creator
 
-A volte chiamo Instagram «l'oppio della mia generazione». È il mio modo di descrivere la presa che ha sulla mia attenzione, non un'affermazione scientifica su chiunque lo usi.
-
-Ho creato questo progetto perché volevo tornare a scegliere quando aprire l'app. Qualche secondo di attrito, un motivo per entrarci e una durata decisa prima si adattano al rapporto che voglio avere con il telefono.
+Una soluzione leggera all'«oppio della mia generazione». Non è perfetta né universale, ma per me è un modo semplice per mettere un po' di attrito tra un tap e lo scroll.
 
 Questo repository racconta la soluzione di una persona a quel problema. Se l'idea ti è utile, prenditi il tempo di adattarla alla tua routine.
 

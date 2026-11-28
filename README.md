@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.webp" alt="Instagram Gate — A pause before the scroll." width="100%"></p>
+# Instagram Gate
 
 <p align="center"><strong>A personal Instagram friction gate, built around iOS Shortcuts, Scriptable, and my daily Focus routine.</strong></p>
 
@@ -6,11 +6,7 @@
 
 ## Why I built it
 
-Instagram had become something I opened before deciding whether I actually wanted to use it. I wanted a small interruption between that reflex and the feed: a moment to choose a reason and a time limit.
-
-This project started when I was using an **iPhone 13 mini**. I wanted something simple, practical, and integrated with the tools already on my phone. Instagram Gate combines native Shortcuts prompts and Focus automations with a small JavaScript engine running in Scriptable.
-
-**This is a highly personal setup.** It fits my habits, my Focus modes, and my notification preferences. I am sharing the implementation and the reasoning behind it; another person's routine may need different choices and changes to the source.
+I started this project when I was using an **iPhone 13 mini** and wanted a simple way to limit my time on Instagram, using Shortcuts, Scriptable, and the Focus modes I already had set up. It is built around my routine and preferences, so using it elsewhere may take some adaptation.
 
 ## What using it feels like
 
@@ -93,9 +89,7 @@ The supplied suites cover **26 engine scenarios and 9 installer tests**. They us
 
 ## Note from the creator
 
-I sometimes call Instagram “the opium of my generation.” That is how I describe its pull on my own attention, rather than a scientific claim about everyone who uses it.
-
-I built this because I wanted opening the app to become a choice again. A few seconds of friction, a reason for being there, and a duration chosen in advance fit the way I want to use my phone.
+A lightweight solution to “the opium of my generation.” It is not perfect or universal, but for me it is a simple way to put a little friction between a tap and the scroll.
 
 This repository documents one person's solution to that problem. If the idea is useful to you, take the time to adapt it to your own routine.
 
