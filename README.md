@@ -36,13 +36,11 @@ The grayscale appearance, notification filters, and overnight schedule belong to
 
 ## Before installing
 
-**Version 3.4.0 is the existing personal implementation.** The author reports that opening works once first-run permissions have been completed. That report is separate from automated simulation and is not a claim of compatibility with every device or OS version.
-
-The package includes source workflows and a Mac-based preparation/signing tool. **It is not a standalone App Store app or a one-tap universal installer.** Installation requires Scriptable on the iPhone, Shortcuts, a Mac with Python 3 and Apple's `shortcuts` CLI, Focus selections, and four personal automations.
+The package includes the workflows and a Mac tool to prepare and sign them. You need Scriptable and Shortcuts on the iPhone, a Mac with Python 3 and Apple's `shortcuts` CLI, and the four Focus automations below.
 
 Start with [Installation](INSTALLATION.md) ([Italiano](INSTALLAZIONE.md)). Existing users can retain their four triggers and update the workflows and engine together. A new installation must provide a local Scriptable sample action, as described in the guide.
 
-> **First run:** complete the permission prompts before judging the opening behavior. The initial run may pause while Shortcuts and Scriptable request access. Run the one-minute device check after permissions are complete.
+> **First run:** complete the Shortcuts and Scriptable permission prompts, then try a one-minute session.
 
 ## Four automations
 
@@ -57,11 +55,11 @@ Configure these on the iPhone with **Run Immediately** and **Run Shortcut**, wit
 
 ## Practical limits
 
-This is a behavioral aid built on automation callbacks. It can be disabled, and iOS may delay or interrupt an event. Returning Home, launching Instagram, and restoring Focus depend on those events reaching the relevant actions. A different real Focus that takes over during a session is respected.
+The workflow uses iOS automations. If a different Focus takes over during a session, it is kept.
 
 The shipped engine supports **DayLife, Studio, Sonno/Sleep, and no active Focus** as starting contexts. Other starting Focus names are rejected. Supporting another routine requires updating the engine, workflow bindings, and installer mappings together; simply choosing a different Focus at import does not change the matching rules.
 
-The shipped engine stores its state locally in Scriptable's Keychain and has no network requests or analytics code. Shortcuts syncing and the platforms used to install it remain subject to their own settings.
+The shipped engine stores its state locally in Scriptable's Keychain and has no network requests or analytics code.
 
 ## Project guide
 
@@ -85,7 +83,7 @@ node tools/test_engine.js
 python3 tools/test_prepare.py
 ```
 
-The supplied suites cover **26 engine scenarios and 9 installer tests**. They use mocks and synthetic fixtures; Apple signing and iPhone automation behavior require checks on the actual devices. See [Validation](VALIDATION.md).
+The suites cover **26 engine scenarios and 9 installer tests**. See [Validation](VALIDATION.md) for coverage and [Testing](TESTING.md) for the one-minute phone check.
 
 ## Note from the creator
 

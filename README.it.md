@@ -36,13 +36,11 @@ La scala di grigi, i filtri delle notifiche e gli orari notturni fanno parte del
 
 ## Prima dell'installazione
 
-La **3.4.0 è l'implementazione personale già esistente**. Ho confermato che l'apertura funziona dopo aver completato i permessi del primo avvio. Questa conferma è distinta dai test automatici e non dimostra la compatibilità con ogni dispositivo o versione del sistema operativo.
-
-Il pacchetto contiene i sorgenti dei comandi e uno strumento Mac per prepararli e firmarli. **Non è un'app autonoma da App Store né un'installazione universale con un solo tocco.** Servono Scriptable su iPhone, Comandi Rapidi, un Mac con Python 3 e il comando Apple `shortcuts`, le Full immersion e quattro automazioni personali.
+Il pacchetto contiene i comandi e uno strumento Mac per prepararli e firmarli. Servono Scriptable e Comandi Rapidi su iPhone, un Mac con Python 3 e il comando Apple `shortcuts`, più le quattro automazioni delle Full immersion elencate sotto.
 
 Parti da [Installazione](INSTALLAZIONE.md). Chi aggiorna può conservare i quattro trigger e aggiornare insieme comandi e motore. Una nuova installazione richiede un'azione Scriptable campione locale, descritta nella guida.
 
-> **Primo avvio:** completa le richieste di autorizzazione prima di valutare il comportamento dell'apertura. Inizialmente il flusso può fermarsi mentre Comandi Rapidi e Scriptable chiedono i permessi. Dopo, esegui la prova da un minuto sul telefono.
+> **Primo avvio:** completa le richieste di autorizzazione di Comandi Rapidi e Scriptable, poi prova una sessione da un minuto.
 
 ## Quattro automazioni
 
@@ -57,11 +55,11 @@ Su iPhone imposta **Esegui immediatamente** e **Esegui comando rapido**, senza i
 
 ## Limiti pratici
 
-È un aiuto comportamentale basato sulle automazioni: si può disattivare e iOS può ritardare o interrompere gli eventi. Ritorno alla Home, apertura di Instagram e ripristino della Full immersion dipendono dall'esecuzione delle azioni corrispondenti. Se nel frattempo subentra un'altra Full immersion reale, viene rispettata.
+Il flusso usa le automazioni di iOS. Se durante una sessione subentra un'altra Full immersion, viene mantenuta.
 
 Il motore distribuito accetta **DayLife, Studio, Sonno/Sleep oppure nessuna Full immersion attiva** come contesto iniziale. Altri nomi iniziali vengono rifiutati. Per una routine diversa occorre aggiornare insieme motore, associazioni nei comandi e mappature dell'installatore: selezionare un'altra modalità durante l'importazione non cambia da solo queste regole.
 
-Il motore salva lo stato localmente nel Keychain di Scriptable e non contiene richieste di rete o codice di analisi dell'utilizzo. Sincronizzazione dei comandi e piattaforme di installazione seguono le rispettive impostazioni.
+Il motore salva lo stato localmente nel Keychain di Scriptable e non contiene richieste di rete o codice di analisi dell'utilizzo.
 
 ## Documentazione e sorgenti
 
@@ -85,7 +83,7 @@ node tools/test_engine.js
 python3 tools/test_prepare.py
 ```
 
-Le suite fornite coprono **26 scenari del motore e 9 test dell'installatore**, usando simulazioni e dati sintetici. Firma Apple e comportamento delle automazioni richiedono verifiche su Mac e iPhone reali. Vedi [Validazione](VALIDATION.md).
+Le suite coprono **26 scenari del motore e 9 test dell'installatore**. Vedi [Validazione](VALIDATION.md) per i dettagli e [Test](TESTING.md) per la prova da un minuto sul telefono.
 
 ## Note from the creator
 

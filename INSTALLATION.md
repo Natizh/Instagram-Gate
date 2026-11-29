@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Italiano](INSTALLAZIONE.md)
 
-This is the existing personal 3.4.0 implementation. Setup includes local preparation and Apple signing on a Mac, plus configuration on an iPhone. The unsigned plists in `sources/` are build inputs: do not import them directly.
+Prepare and sign the shortcuts on a Mac, then configure them on the iPhone. The unsigned plists in `sources/` are build inputs: do not import them directly.
 
 ## Requirements
 
@@ -11,7 +11,7 @@ This is the existing personal 3.4.0 implementation. Setup includes local prepara
 - Shortcuts synchronized between the Mac and iPhone for this installation path.
 - The Focus contexts referenced by the workflows: DayLife, Studio, system Sleep/Sonno, and a custom IG TIMER. See [Personal setup](docs/PERSONAL-SETUP.md) before adapting the names.
 
-Node is needed only for development tests. The repository does not declare a verified minimum iOS or macOS version.
+Node is needed only for development tests.
 
 ## 1. Prepare the local Scriptable action
 
@@ -27,7 +27,7 @@ For a new installation, or if the existing action cannot be recognized, create a
 | Open/show during execution | Off |
 | Allow Long Running | Off |
 
-Create the named script in Scriptable first. Do not execute the sample. Let it sync to the Mac. Alternatively, the preparation tool accepts an unsigned sample plist named `IG Scriptable Sample.plist` in the project root. The sample/bootstrap route has automated fixture coverage; a fresh end-to-end installation remains a device check.
+Create the named script in Scriptable first. Do not execute the sample. Let it sync to the Mac. Alternatively, the preparation tool accepts an unsigned sample plist named `IG Scriptable Sample.plist` in the project root.
 
 ## 2. Prepare and sign
 
@@ -60,12 +60,10 @@ Use Run Immediately, no external input, and disable execution notifications wher
 
 ## 6. Complete first-run permissions
 
-Run the opening flow interactively and complete the permission prompts shown by Shortcuts and Scriptable. The first execution can pause for authorization and behave differently from later runs. The author initially mistook this for an opening failure and subsequently confirmed that opening works after permissions are completed.
-
-Do not assume setup is complete while an authorization prompt is still waiting. Check the selected Focus entities and automation targets again if the flow stops after permissions are complete.
+Open Instagram and complete the permission prompts shown by Shortcuts and Scriptable. If the flow stops afterwards, check the selected Focus modes and automation targets.
 
 ## 7. Check on the iPhone
 
 With IG TIMER off and DayLife or Studio active, open Instagram and choose one minute. Stay until expiry. Verify that the workflow returns Home, restores the original Focus, and asks for a new duration when Instagram is opened again.
 
-Also check early exit and cancellation using [Testing](TESTING.md). iOS callbacks may be delayed or interrupted, so the desktop test suite does not replace this check.
+Also check early exit and cancellation using [Testing](TESTING.md).

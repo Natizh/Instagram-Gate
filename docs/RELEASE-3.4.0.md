@@ -15,4 +15,4 @@ Instagram friction gate using iOS Shortcuts and Scriptable. Chosen minutes are c
 
 ## Validation
 
-`node tools/test_engine.js` executes the shipped engine with mocked Scriptable APIs and clock (26 scenarios). `python3 tools/test_prepare.py` runs 9 installer tests. These are not on-device iOS tests. See [VALIDATION.md](../VALIDATION.md) for limitations.
+`node tools/test_engine.js` executes the shipped engine with mocked Scriptable APIs and clock (26 scenarios). `python3 tools/test_prepare.py` runs 9 installer tests. See [VALIDATION.md](../VALIDATION.md) for details.
