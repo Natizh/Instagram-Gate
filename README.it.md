@@ -2,7 +2,7 @@
 
 <p align="center"><strong>Un progetto personale per mettere attrito all'apertura di Instagram, usando Comandi Rapidi, Scriptable e le Full immersion della mia routine.</strong></p>
 
-<p align="center"><a href="README.md">English</a> · <strong>Italiano</strong> · <a href="INSTALLAZIONE.md">Installazione</a> · <a href="docs/PERSONAL-SETUP.md">La mia routine</a> · <a href="ARCHITECTURE.md">Architettura</a></p>
+<p align="center"><a href="README.md">English</a> · <strong>Italiano</strong> · <a href="INSTALLAZIONE.md">Installazione</a> · <a href="docs/PERSONAL-SETUP.md">La mia routine</a> · <a href="ARCHITECTURE.md">Architettura</a> · <a href="AI-CONTEXT.md">Personalizza con l’AI</a></p>
 
 ## Perché l'ho creato
 
@@ -61,11 +61,16 @@ Il motore distribuito accetta **DayLife, Studio, Sonno/Sleep oppure nessuna Full
 
 Il motore salva lo stato localmente nel Keychain di Scriptable e non contiene richieste di rete o codice di analisi dell'utilizzo.
 
+## Personalizza con l'AI
+
+[AI-CONTEXT.md](AI-CONTEXT.md) raccoglie regole, stati, eventi e punti da modificare, con un prompt pronto da copiare. Condividilo con il tuo modello AI insieme al repository e descrivi la tua routine per creare una versione adatta a te.
+
 ## Documentazione e sorgenti
 
 | File o cartella | Contenuto |
 | --- | --- |
 | [Installazione](INSTALLAZIONE.md) / [Installation](INSTALLATION.md) | Requisiti, configurazione, permessi iniziali e recupero |
+| [Personalizza con l'AI](AI-CONTEXT.md) | Specifica del meccanismo, punti da modificare e prompt |
 | [Configurazione personale](docs/PERSONAL-SETUP.md) | Routine e parti da adattare |
 | [Architettura](ARCHITECTURE.md) | Autorizzazione, scadenza, ripristino e limiti degli eventi |
 | [Test](TESTING.md) / [Validazione](VALIDATION.md) | Comandi, copertura delle simulazioni e prove sui dispositivi |
@@ -87,7 +92,7 @@ Le suite coprono **26 scenari del motore e 9 test dell'installatore**. Vedi [Val
 
 ## Note from the creator
 
-Una soluzione leggera all'«oppio della mia generazione». Non è perfetta né universale, ma per me è un modo semplice per mettere un po' di attrito tra un tap e lo scroll.
+Una soluzione leggera all'oppio della mia generazione. Non è perfetta né universale, ma per me è un modo semplice per mettere un po' di attrito tra un tap e lo scroll.
 
 Questo repository racconta la soluzione di una persona a quel problema. Se l'idea ti è utile, prenditi il tempo di adattarla alla tua routine.
 

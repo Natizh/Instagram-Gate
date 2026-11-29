@@ -2,7 +2,7 @@
 
 <p align="center"><strong>A personal Instagram friction gate, built around iOS Shortcuts, Scriptable, and my daily Focus routine.</strong></p>
 
-<p align="center"><strong>English</strong> · <a href="README.it.md">Italiano</a> · <a href="INSTALLATION.md">Setup</a> · <a href="docs/PERSONAL-SETUP.md">My Focus routine</a> · <a href="ARCHITECTURE.md">Architecture</a></p>
+<p align="center"><strong>English</strong> · <a href="README.it.md">Italiano</a> · <a href="INSTALLATION.md">Setup</a> · <a href="docs/PERSONAL-SETUP.md">My Focus routine</a> · <a href="ARCHITECTURE.md">Architecture</a> · <a href="AI-CONTEXT.md">Customize with AI</a></p>
 
 ## Why I built it
 
@@ -61,11 +61,16 @@ The shipped engine supports **DayLife, Studio, Sonno/Sleep, and no active Focus*
 
 The shipped engine stores its state locally in Scriptable's Keychain and has no network requests or analytics code.
 
+## Customize with AI
+
+[AI-CONTEXT.md](AI-CONTEXT.md) collects the rules, states, events and customization points, with a ready-to-copy prompt. Share it and the repository with your AI model, then describe your routine to build your own version.
+
 ## Project guide
 
 | File or folder | Contents |
 | --- | --- |
 | [Installation](INSTALLATION.md) / [Installazione](INSTALLAZIONE.md) | Requirements, setup, first-run permissions, and recovery |
+| [AI customization brief](AI-CONTEXT.md) | Mechanism specification, edit map and prompt |
 | [Personal setup](docs/PERSONAL-SETUP.md) | My Focus routine and what needs adaptation |
 | [Architecture](ARCHITECTURE.md) | Authorization, expiry, restoration, and callback limits |
 | [Testing](TESTING.md) / [Validation](VALIDATION.md) | Commands, simulation coverage, and device checks |
@@ -87,7 +92,7 @@ The suites cover **26 engine scenarios and 9 installer tests**. See [Validation]
 
 ## Note from the creator
 
-A lightweight solution to “the opium of my generation.” It is not perfect or universal, but for me it is a simple way to put a little friction between a tap and the scroll.
+A lightweight solution to the opium of my generation. It is not perfect or universal, but for me it is a simple way to put a little friction between a tap and the scroll.
 
 This repository documents one person's solution to that problem. If the idea is useful to you, take the time to adapt it to your own routine.
 
